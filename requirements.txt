@@ -1,0 +1,6 @@
+tensorflow
+streamlit
+streamlit-drawable-canvas
+pillow
+numpy
+opencv-python-headless
