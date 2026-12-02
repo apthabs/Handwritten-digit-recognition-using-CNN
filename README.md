@@ -161,6 +161,13 @@ If the user writes or uploads an image containing:
 The system separates the digits 1, 2, 3, 4 and 5, predicts each digit using CNN and combines the results.
 
 **Output:** 12345
+## screentshots of input and outputs
+<img width="1050" height="796" alt="Screenshot 2026-12-02 212928" src="https://github.com/user-attachments/assets/9e3e0c5f-e1a4-4cb2-8f94-5d656c44daf2" />
+**input**
+<img width="947" height="537" alt="Screenshot 2026-12-02 212936" src="https://github.com/user-attachments/assets/3596efb1-07fe-40f7-ad29-c701eb766149" />
+**output**
+
+
 
 ## Limitations
 
